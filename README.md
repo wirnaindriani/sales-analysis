@@ -10,6 +10,6 @@ Insight & Rekomendasi
 • Konsentrasi pasar: Sumatera memimpin wilayah (Rp18,8 M) dan 10 produk teratas menyumbang 33,5% total sales. Saran: prioritaskan ketersediaan stok Top 10 di Sumatera dan Sulawesi.
 
 File Proyek
-• sales_analysis.sql — Query agregasi KPI, tren bulanan, kategori, wilayah, dan Top 10 produk.
+• sales-analysis.sql — Query agregasi KPI, tren bulanan, kategori, wilayah, dan Top 10 produk.
 • sales-dashboard.xlsx — Berisi dataset mentah, pengolahan data, dan sheet dashboard pembanding.
 • sales dashboard.pbix — Dashboard interaktif Power BI (buka dengan Power BI Desktop).
